@@ -1,0 +1,15 @@
+body {
+    font-family: sans-serif;
+}
+
+header {
+    background-color:#33CCCC;
+}
+
+img {
+    border: 4px double #333;
+}
+
+footer {
+    background-color:#33CCCC;
+}
